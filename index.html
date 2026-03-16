@@ -21,8 +21,8 @@ top:0;
 left:0;
 width:100%;
 height:100%;
-display:none;
 z-index:10;
+pointer-events:none;
 }
 
 </style>
@@ -32,13 +32,13 @@ z-index:10;
 
 <div class="bloqueo" id="bloqueo"></div>
 
-<iframe id="marcador" src="https://b4b92c99-15fe-4966-9e1a-717c751cc7ed-00-3ogskpc9svmk2.janeway.replit.dev/"></iframe>
+<iframe src="https://b4b92c99-15fe-4966-9e1a-717c751cc7ed-00-3ogskpc9svmk2.janeway.replit.dev/"></iframe>
 
 <script>
 
-setInterval(()=>{
-document.getElementById("bloqueo").style.display="block";
-},5000);
+setTimeout(()=>{
+document.getElementById("bloqueo").style.pointerEvents="auto";
+},10000);
 
 </script>
 
